@@ -6,16 +6,24 @@ Tower defense de naves em linha neon sobre o espaço preto. Ponha suas naves, ac
 
 > O jogo ainda não está nas lojas. Este repositório é só a vitrine: o código é fechado.
 
-| | | | |
-|---|---|---|---|
-| ![Ponha cada nave onde quiser](imagens/1.jpg) | ![Evolua com o dinheiro dos monstros](imagens/2.jpg) | ![Cerque o chefe pelo mapa inteiro](imagens/3.jpg) | ![Cada monstro tem uma fraqueza](imagens/4.jpg) |
+| | | | | |
+|---|---|---|---|---|
+| ![Ponha cada nave onde quiser](imagens/1.jpg) | ![Evolua com o dinheiro dos monstros](imagens/2.jpg) | ![Cerque o chefe pelo mapa inteiro](imagens/3.jpg) | ![Cada monstro tem uma fraqueza](imagens/4.jpg) | ![Cada nave tem a sua aula](imagens/5.jpg) |
 
-## Como se joga
+## Como jogar
 
-- Ponha as naves em qualquer lugar livre do mapa.
-- Cada monstro resiste à nave da cor dele e tem uma fraqueza. Acerte a fraqueza e o dano dobra.
-- Evolua cada nave até o nível 5. Ela muda de forma e ganha poder.
-- O chefe só cai se apanhar por um bom pedaço do caminho.
+- **Puxe as naves para o lado** para ver todas. Para usar uma, arraste para cima, até o mapa, ou toque nela e depois no lugar.
+- **Vale qualquer lugar livre.** Só não vale em cima da passagem, do Farol, do buraco negro ou de outra nave. Perto da passagem, a nave encosta sozinha na vaga.
+- **Olhe a cor.** O monstro resiste à nave da mesma cor. Quando ele mostra um escudo, a nave que acertou é a errada. Todo monstro, menos o chefe, tem também uma fraqueza: acerte, e o dano dobra.
+- **Use o mapa todo.** O chefe só cai se apanhar por um bom pedaço do caminho. Quando ele fica com um escudo dourado, já está levando tudo o que aceita ali: ponha as próximas naves mais adiante.
+- **Olhe a entrada que pisca em vermelho.** É por ela que o chefe da próxima onda vem.
+- **Toque numa nave do mapa** para ver o dano dela, evoluir com dinheiro ou vender. Ela vai até o nível 5, muda de forma e ganha poder. Se foi para o lugar errado, **desfazer** devolve tudo nos primeiros 8 segundos.
+- **Abra dois dedos** para ver o mapa de perto. No computador, use a roda do mouse.
+- **Monstro quebrado solta moedas.** Cada uma vale 1 e vai sozinha para a nave mais próxima. Se cair longe das naves, passe o dedo nela antes que apague.
+- **Quando o anel do Farol fechar**, toque nele: o Clarão fere todo mundo na tela.
+- **Toque na próxima onda**, no alto, para chamar antes da hora e ganhar um bônus.
+- **Pode parar no meio.** A tela inicial ganha um **Continuar**, que volta exatamente dali.
+- **Som e vibração** desligam na pausa. O som também, no alto-falante da tela inicial.
 
 ## O que tem
 
