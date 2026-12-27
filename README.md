@@ -1,6 +1,6 @@
-![Neonauta](imagens/capa.png)
+![AstroNeon](imagens/capa.png)
 
-# Neonauta
+# AstroNeon
 
 Tower defense de naves em linha neon sobre o espaço preto. Ponha suas naves, acerte a cor e não deixe nenhum monstro chegar ao Farol.
 
@@ -19,8 +19,8 @@ Tower defense de naves em linha neon sobre o espaço preto. Ponha suas naves, ac
 
 ## O que tem
 
-- 14 mapas e 5 naves para jogar sem pagar, com uma aula para cada nave.
-- O jogo completo, numa compra só, traz mais 3 naves e 7 mapas.
+- 15 mapas e 5 naves para jogar sem pagar, com uma aula para cada nave.
+- O jogo completo, numa compra só, traz mais 3 naves e 6 mapas.
 - 8 monstros, cada um com o seu truque.
 - Sem anúncios, sem caixa de recompensa e sem moeda à venda.
 - Funciona sem internet e sem conta.
