@@ -12,6 +12,7 @@ Tower defense de naves em linha neon sobre o espaço preto. Ponha suas naves, ac
 
 ## Como jogar
 
+- **O Iniciante ensina jogando.** Na hora certa, a partida para e mostra, com uma animação, como fazer. Para rever, abra **Opções**, **Guia**, **Regras**.
 - **Puxe as naves para o lado** para ver todas. Para usar uma, arraste para cima, até o mapa, ou toque nela e depois no lugar.
 - **Vale qualquer lugar livre.** Só não vale em cima da passagem, do Farol, do buraco negro ou de outra nave. Perto da passagem, a nave encosta sozinha na vaga.
 - **Olhe a cor.** O monstro resiste à nave da mesma cor. Quando ele mostra um escudo, a nave que acertou é a errada. Todo monstro, menos o chefe, tem também uma fraqueza: acerte, e o dano dobra.
@@ -29,6 +30,7 @@ Tower defense de naves em linha neon sobre o espaço preto. Ponha suas naves, ac
 | | |
 |---|---|
 | ![O menu, com poucos botões](imagens/menu.jpg) | ![Entrar com o Google ou com e-mail](imagens/login.jpg) |
+| ![O jogo para e mostra como pegar as moedas](imagens/moedas.jpg) | ![E como usar o poder do Farol](imagens/clarao.jpg) |
 
 ## O que tem
 
