@@ -23,12 +23,12 @@ Tower defense de naves em linha neon sobre o espaço preto. Ponha suas naves, ac
 - **Quando o anel do Farol fechar**, toque nele: o Clarão fere todo mundo na tela.
 - **Toque na próxima onda**, no alto, para chamar antes da hora e ganhar um bônus.
 - **Pode parar no meio.** A tela inicial ganha um **Continuar**, que volta exatamente dali.
-- **Som e vibração** desligam na pausa. O som também, no botão da tela inicial.
+- **Som e vibração** desligam na pausa. O som também, em **Opções**, na tela inicial.
 - **Conta é opcional.** Ela guarda suas estrelas e leva para outro aparelho. No Android, dá para entrar com o Google; em qualquer um, com e-mail e senha.
 
 | | |
 |---|---|
-| ![O menu em lista](imagens/menu.jpg) | ![Entrar com o Google ou com e-mail](imagens/login.jpg) |
+| ![O menu, com poucos botões](imagens/menu.jpg) | ![Entrar com o Google ou com e-mail](imagens/login.jpg) |
 
 ## O que tem
 
