@@ -6,15 +6,13 @@ Tower defense de naves em linha neon sobre o espaço preto. Ponha suas naves, ac
 
 ## Baixar
 
-**[Baixar o AstroNeon no Google Play](https://play.google.com/apps/testing/io.github.jonathanoishi.neonauta)**
+O jogo está em teste fechado, para Android, no Brasil. Qualquer pessoa pode entrar. Use a mesma conta Google nos três passos, a da sua Play Store:
 
-O jogo está em teste fechado, para Android, no Brasil. Por enquanto, o link só abre para quem está na lista de testadores:
+1. **[Entre no grupo de testadores](https://groups.google.com/g/astroneon-testadores)** e toque em **Participar do grupo**. A página diz que você não tem permissão até entrar: é normal.
+2. **[Aceite ser testador](https://play.google.com/apps/testing/io.github.jonathanoishi.neonauta)**: toque no botão azul, **Become a tester** ou **Tornar-se testador**. Sem esse toque, o teste não conta.
+3. **[Instale pela Play Store](https://play.google.com/store/apps/details?id=io.github.jonathanoishi.neonauta)**.
 
-1. Peça para entrar na lista em [Fale com a gente](https://jonathanoishi.github.io/astroneon/), no site, e diga o Gmail que você usa na Play Store.
-2. Depois da resposta, abra o link com esse mesmo Gmail e aceite ser testador.
-3. Na mesma página, siga para a Play Store e instale.
-
-Ainda não há versão para iPhone.
+Se o segundo link disser que o app não está disponível, confira se é a mesma conta e tente de novo mais tarde. Ainda não há versão para iPhone.
 
 > Este repositório é só a vitrine: o código é fechado.
 
