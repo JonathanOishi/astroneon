@@ -4,7 +4,19 @@
 
 Tower defense de naves em linha neon sobre o espaço preto. Ponha suas naves, acerte a cor e não deixe nenhum monstro chegar ao Farol.
 
-> O jogo ainda não está nas lojas. Este repositório é só a vitrine: o código é fechado.
+## Baixar
+
+**[Baixar o AstroNeon no Google Play](https://play.google.com/apps/testing/io.github.jonathanoishi.neonauta)**
+
+O jogo está em teste fechado, para Android, no Brasil. Por enquanto, o link só abre para quem está na lista de testadores:
+
+1. Peça para entrar na lista em [Fale com a gente](https://jonathanoishi.github.io/astroneon/), no site, e diga o Gmail que você usa na Play Store.
+2. Depois da resposta, abra o link com esse mesmo Gmail e aceite ser testador.
+3. Na mesma página, siga para a Play Store e instale.
+
+Ainda não há versão para iPhone.
+
+> Este repositório é só a vitrine: o código é fechado.
 
 | | | | | |
 |---|---|---|---|---|
